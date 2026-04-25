@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Experience — Piano</title>
-  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/styles.css?v=9">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@400;500;600;700&family=Sora:wght@300;400;500;600;700&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="preload" href="assets/fonts/SpecialElite.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css?v=47">
 </head>
 <body>
   <!-- Page Transition Overlay -->
@@ -16,7 +17,7 @@
 
   <!-- Menu Button -->
   <button class="menu-btn" aria-label="Menu" aria-expanded="false">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+    <svg viewBox="0 0 24 24" fill="currentColor">
       <rect x="4" y="6" width="16" height="2" rx="1"/>
       <rect x="4" y="11" width="16" height="2" rx="1"/>
       <rect x="4" y="16" width="16" height="2" rx="1"/>
@@ -39,42 +40,43 @@
   </div>
 
   <!-- Experience Page -->
-  <div class="page">
-    <div class="page-content experience-page">
-      <!-- Header -->
-      <div class="experience-header animate-fade-in-down delay-1">
-        <h1 class="text-page-title">Journey</h1>
-      </div>
+  <div class="page experience-ariel">
+    <div class="container">
+      <h1 class="page-title">Exploration.</h1>
 
-      <!-- Desktop: Side-by-side -->
-      <div class="experience-desktop">
-        <!-- Left: Map -->
-        <div id="experience-map" class="experience-map-panel"></div>
-
-        <!-- Right: Timeline -->
-        <div class="experience-timeline-panel">
-          <div id="experience-cards" class="experience-cards"></div>
+      <!-- Hero / Map Section -->
+      <section class="hero-section">
+        <div class="map-container" id="experience-map">
+          <div id="map-wrapper">
+            <!-- Journey map SVG -->
+            <svg class="world-map" viewBox="0 0 775 570" xmlns="http://www.w3.org/2000/svg">
+              <image href="assets/images/ChinaMap.svg" width="775" height="570"/>
+              <g id="map-markers"></g>
+            </svg>
+          </div>
         </div>
-      </div>
+      </section>
 
-      <!-- Mobile: Stacked -->
-      <div class="experience-mobile">
-        <div id="experience-map-mobile" class="experience-map-panel"></div>
-        <div id="experience-cards-mobile" class="experience-cards"></div>
-      </div>
+      <!-- Experience List -->
+      <div id="experience-list" class="experience-list"></div>
     </div>
   </div>
 
-  <script src="js/data.js"></script>
+  <script src="js/data.js?v=4"></script>
   <script src="js/audio.js"></script>
-  <script src="js/transitions.js?v=4"></script>
+  <script src="js/transitions.js?v=34"></script>
   <script src="js/menu.js"></script>
-  <script src="js/map.js?v=5"></script>
+  <script src="js/map.js?v=22"></script>
   <script>
     document.addEventListener('DOMContentLoaded', function() {
       window.PianoApp.initTransitions();
       window.PianoApp.initMenu();
-      window.PianoApp.initMap();
+      try {
+        window.PianoApp.initMap();
+        console.log('[Piano] initMap completed');
+      } catch(e) {
+        console.error('[Piano] initMap error:', e);
+      }
     });
   </script>
 </body>
