@@ -62,6 +62,86 @@ window.PianoApp.data = {
 
   experiences: [
     {
+      id: "5",
+      orgName: "Moonix",
+      orgNameEn: "Moonix",
+      orgLocation: "杭州",
+      orgLocationEn: "Hangzhou",
+      tags: ["AI-native", "GTM"],
+      tagsEn: ["AI-native", "GTM"],
+      position: "AI-native 产品体验官",
+      positionEn: "AI-native Product Experience Officer",
+      startDate: "2026-11",
+      endDate: null,
+      roles: []
+    },
+    {
+      id: "6",
+      orgName: "京东集团股份有限公司",
+      orgNameEn: "JD.com, Inc.",
+      orgLocation: "上海",
+      orgLocationEn: "Shanghai",
+      tags: ["世界 500 强", "AI 硬件"],
+      tagsEn: ["Fortune Global 500", "AI Hardware"],
+      position: "AI 智能硬件产品经理",
+      positionEn: "AI Smart Hardware Product Manager",
+      startDate: "2026-08",
+      endDate: "2026-11",
+      roles: [
+        {
+          titleZh: "背景介绍",
+          titleEn: "Background",
+          description: "负责家用护理床新品项目。结合竞品分析和用户调研，发现该品类市场已基本解决功能的“有没有”，却未解决功能“好不好用”的问题：低端产品功能齐全但陷入价格内卷，中高端产品主要依靠品牌溢价或外观，隐私等软性差异化；",
+          descriptionEn: "Led a new home-care-bed project. Through competitive analysis and user research, found that the category had largely solved whether a feature exists but not whether it works well: entry-level products are feature-complete yet stuck in price wars, while mid- and high-end products rely mainly on brand premium or superficial differentiation such as appearance and privacy."
+        },
+        {
+          titleZh: "产品定义",
+          titleEn: "Product Definition",
+          description: "基于成熟产品选型开展定制开发；硬件侧更看重中着手用户体验优化的方案，并联合供应商持续优化；软件侧主导功能规划与开发落地，围绕被看护人行动不便及看护人日常护理场景，设计语音操控、定时提醒和听书功能；",
+          descriptionEn: "Ran custom development based on mature product selections. On hardware, prioritized options that improve the out-of-the-box user experience and worked with suppliers to keep refining them; on software, led feature planning and development, designing voice control, scheduled reminders, and audiobook features around scenarios where care recipients have limited mobility and caregivers perform daily care."
+        },
+        {
+          titleZh: "项目推进",
+          titleEn: "Project Delivery",
+          description: "参与供应商筛选，线下走访及方案确认，推动音频模组选型，跟进硬件，App 与语音能力的开发联调。",
+          descriptionEn: "Participated in supplier screening, on-site visits, and solution confirmation; drove audio-module selection and followed through on the development and integration of hardware, app, and voice capabilities."
+        }
+      ]
+    },
+    {
+      id: "7",
+      orgName: "上海灵感公式技术有限公司",
+      orgNameEn: "Inspirix",
+      orgLocation: "上海",
+      orgLocationEn: "Shanghai",
+      tags: ["AI-native", "初创"],
+      tagsEn: ["AI-native", "Startup"],
+      position: "AI 产品经理",
+      positionEn: "AI Product Manager",
+      startDate: "2026-06",
+      endDate: "2026-07",
+      roles: [
+        {
+          titleZh: "背景介绍",
+          titleEn: "Background",
+          description: "AI-native 初创团队，核心产品 whacka 是一款面向非技术背景 C 端用户的 AI 自然语言 App 生成平台。",
+          descriptionEn: "AI-native startup whose core product, whacka, is an AI natural-language app-generation platform for non-technical consumer users."
+        },
+        {
+          titleZh: "UI/UX 体验优化",
+          titleEn: "UI/UX Experience Optimization",
+          description: "瞄准核心用户画像，提出“低认知负荷”体验原则，指导如下核心流程改版：<ul><li><strong>核心对话页 (chatbox)</strong>: 摘要化输出；“publish”按钮串联发布配置；触达付费墙时: 通过简化 pricing 信息层级缩短用户付费决策路径，通过展示用户 App 画面利用即时视觉正向反馈与沉没成本效应提升转化意愿，付费漏斗转化提升 10%。</li><li><strong>Agent 评测</strong>: 建立多场景 Benchmark 矩阵，设计多维评估指标(PM, Dev, QA, output)，探索评估自动化与自进化。</li></ul>",
+          descriptionEn: "Targeted the core user profile and introduced a “low cognitive load” experience principle to guide the redesign of key flows:<ul><li><strong>Core chatbox</strong>: summarized outputs; a “publish” button tied publishing configuration together; at the paywall, simplified the pricing hierarchy to shorten the user's paid-decision path, and used the user's app preview for instant visual positive feedback plus sunk-cost effects to raise conversion intent — lifting paywall-funnel conversion by 10%.</li><li><strong>Agent evaluation</strong>: built a multi-scenario benchmark matrix, defined multi-dimensional evaluation metrics (PM, Dev, QA, output), and explored automated and self-evolving evaluation.</li></ul>"
+        },
+        {
+          titleZh: "增长工程",
+          titleEn: "Growth Engineering",
+          description: "围绕 C 端个人与 SMB 场景，构思推广方案，制作产品 MVP，进行社媒分发，并基于数据反馈进行迭代。",
+          descriptionEn: "Around consumer individual and SMB scenarios, conceived promotion plans, built product MVPs, distributed them through social media, and iterated based on data feedback."
+        }
+      ]
+    },
+    {
       id: "1",
       orgName: "北京师范大学",
       orgNameEn: "Beijing Normal University",

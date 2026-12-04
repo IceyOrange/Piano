@@ -609,7 +609,9 @@ window.PianoApp.initMap = function () {
     { city: "武功山", cityEn: "Mt. Wugong",  x: 518.2, y: 438.5 },
     { city: "柳州",   cityEn: "Liuzhou",     x: 454.9, y: 473.4 },
     { city: "大红山", cityEn: "Mt. Dahong",  x: 488.2, y: 194.7 },
-    { city: "佛山",   cityEn: "Foshan",      x: 496.1, y: 503.5 }
+    { city: "佛山",   cityEn: "Foshan",      x: 496.1, y: 503.5 },
+    { city: "上海",   cityEn: "Shanghai",    x: 605.8, y: 389.8 },
+    { city: "杭州",   cityEn: "Hangzhou",    x: 591.6, y: 403.1 }
   ];
 
   function renderMapMarkers() {
@@ -717,10 +719,17 @@ window.PianoApp.initMap = function () {
           updatePos(p.x, p.y);
         });
 
+        function logPosition() {
+          console.log('[Piano] marker "' + label + '" at x: ' +
+            Number(dot.getAttribute("cx")).toFixed(1) + ', y: ' +
+            Number(dot.getAttribute("cy")).toFixed(1));
+        }
+
         svgEl.addEventListener("mouseup", function () {
           if (!dragging) return;
           dragging = false;
           g.style.cursor = "move";
+          logPosition();
         });
 
         svgEl.addEventListener("mouseleave", function () {
@@ -746,6 +755,7 @@ window.PianoApp.initMap = function () {
         g.addEventListener("touchend", function () {
           if (!dragging) return;
           dragging = false;
+          logPosition();
         });
       }
 
@@ -835,11 +845,12 @@ window.PianoApp.initMap = function () {
         var fallbackDesc = (lang === 'en' && exp.descriptionEn != null)
           ? exp.descriptionEn
           : (exp.description || '');
-        rolesHtml =
-          '<div class="job-item">' +
-            '<div class="job-desc"><div>' + fallbackDesc.replace(/\n/g, '<br>') + "</div></div>" +
-            '<div class="job-role"><span class="role-zh">' + position + "</span></div>" +
-          "</div>";
+        rolesHtml = fallbackDesc
+          ? '<div class="job-item">' +
+              '<div class="job-desc"><div>' + fallbackDesc.replace(/\n/g, '<br>') + "</div></div>" +
+              '<div class="job-role"><span class="role-zh">' + position + "</span></div>" +
+            "</div>"
+          : '';
       }
 
       item.innerHTML =
