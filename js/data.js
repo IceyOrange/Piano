@@ -11,7 +11,7 @@ window.PianoApp.data = {
       year: "2026",
       category: "AI 产品",
       categoryEn: "AI Product",
-      image: "assets/images/glean.png",
+      image: "assets/images/glean.jpg",
       tech: ["浏览器插件", "灵感管理", "AI 洞察"],
       techEn: ["Browser Extension", "Idea Capture", "AI Insights"],
       link: "https://glean.lovegood.cool",
