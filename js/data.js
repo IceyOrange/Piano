@@ -82,7 +82,7 @@ window.PianoApp.data = {
       orgLocation: "上海",
       orgLocationEn: "Shanghai",
       tags: ["世界 500 强", "AI 硬件"],
-      tagsEn: ["Fortune Global 500", "AI Hardware"],
+      tagsEn: ["Fortune 500", "AI Hardware"],
       position: "AI 智能硬件产品经理",
       positionEn: "AI Smart Hardware Product Manager",
       startDate: "2026-08",

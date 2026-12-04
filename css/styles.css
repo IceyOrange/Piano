@@ -1004,11 +1004,13 @@ body.vinyl-cursor-active * {
   box-sizing: border-box;
   letter-spacing: 0.05em;
   background: var(--exp-bg-map);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .experience-ariel .tag-row {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   gap: 4px;
   margin-top: 8px;
 }
@@ -1190,7 +1192,7 @@ body.vinyl-cursor-active * {
     margin-top: 0;
     width: auto;
     flex: 0 0 auto;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
   }
 
   .experience-ariel .tag-row::before {
